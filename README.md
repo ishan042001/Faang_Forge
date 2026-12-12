@@ -1235,14 +1235,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👤 Author
 
-**Sarthak Dev**
-- GitHub: [@iam-sarthakdev](https://github.com/iam-sarthakdev)
-- Email: sarthak1712005@gmail.com
-- LinkedIn: [Sarthak Dev](https://linkedin.com/in/sarthak-kanoi)
-
----
 
 ## 🙏 Acknowledgments
 
@@ -1258,6 +1251,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **If you found this project helpful, please consider giving it a ⭐!**
 
-Made with ❤️ by [Sarthak Dev](https://github.com/iam-sarthakdev)
 
 </div>
