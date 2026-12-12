@@ -676,17 +676,6 @@ FAANG-Forge/
    npm run dev
    ```
 
-6. **Access the app**
-   
-   **Live Production Build:**
-   - Frontend: [https://algo-flow-khaki.vercel.app/](https://algo-flow-khaki.vercel.app/)
-   
-   **Local Environment:**
-   - Frontend: `http://localhost:5173`
-   - Backend: `http://localhost:5000`
-
-
----
 
 ## 📡 API Documentation
 
@@ -1174,42 +1163,6 @@ system-design-data/
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-*Your automated coding growth engine with stats, streak tracking, and weekly activity*
-
-### Curated DSA Sheets
-![Curated Sheets](screenshots/curated_sheets.png)
-*Access famous sheets: Sarthak's List, NeetCode 150, Striver's A2Z, NeetCode All, Love Babbar 450*
-
-### All Problems
-![All Problems](screenshots/all_problems.png)
-*Browse, filter, and manage your DSA problems with pattern tags and revision tracking*
-
-### Fundamentals (OS/DBMS/Networks)
-![Fundamentals](screenshots/fundamentals.png)
-*Comprehensive CS fundamentals with structured chapters and progress tracking*
-
-### System Design (HLD/LLD)
-![System Design](screenshots/system_design.png)
-*Learn system design concepts with interactive diagrams and real-world examples*
-
-### Behavioral Interviews
-![Behavioral](screenshots/behavioral.png)
-*Master the "Soft Skills" with STAR method and psychology-based interview prep*
-
-### Top Companies Database
-![Companies](screenshots/companies.png)
-*Practice 7700+ problems from 463 companies including FAANG & top-tier firms*
-
-### Performance Analytics
-![Analytics](screenshots/analytics.png)
-*Track your preparation activity, difficulty breakdown, and revision streaks*
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please follow these steps:
@@ -1226,12 +1179,6 @@ Contributions are welcome! Please follow these steps:
 - Add comments for complex logic
 - Test your changes thoroughly
 - Update documentation if needed
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
