@@ -27,9 +27,8 @@
 - [API Documentation](#-api-documentation)
 - [Database Schema](#-database-schema)
 - [Deployment](#-deployment)
-- [Screenshots](#-screenshots)
 - [Contributing](#-contributing)
-- [License](#-license)
+
 
 ---
 
